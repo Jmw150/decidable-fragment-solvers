@@ -1,0 +1,16 @@
+-R src FragSolve
+
+src/Witness/CourseTheoremNames.v
+src/Witness/TwoVariableFOWitness.v
+src/Witness/GuardedFragmentWitness.v
+src/Witness/ModalLogicKWitness.v
+src/Witness/ModalLogicKCorrectnessWitness.v
+src/Witness/PDLWitness.v
+src/Witness/CTLModelCheckingWitness.v
+src/Witness/LTLModelCheckingWitness.v
+src/Tactics/Index.v
+src/Tactics/SolveFO2.v
+src/Tactics/SolveGuarded.v
+src/Tactics/SolveModalK.v
+src/Tactics/SolvePDL.v
+src/Tactics/SolveCTL_LTL.v

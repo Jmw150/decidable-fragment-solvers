@@ -1,0 +1,22 @@
+DIGEST 89b6cd19c23c5cd2ca9469974ea40948
+Fdemo
+R383:400 FragSolve.Witness.CourseTheoremNames <> <> lib
+R402:421 FragSolve.Witness.TwoVariableFOWitness <> <> lib
+R462:469 FragSolve.Tactics.SolveFO2 <> <> lib
+R479:491 FragSolve.Witness.CourseTheoremNames TwoVariableFO <> mod
+def 624:641 <> demo_fresh_formula
+R645:654 FragSolve.Witness.CourseTheoremNames TwoVariableFO FO2Formula ind
+R661:667 FragSolve.Witness.CourseTheoremNames TwoVariableFO fo2f_or constr
+R674:681 FragSolve.Witness.CourseTheoremNames TwoVariableFO fo2f_ex0 constr
+R684:691 FragSolve.Witness.CourseTheoremNames TwoVariableFO fo2f_and constr
+R694:702 FragSolve.Witness.CourseTheoremNames TwoVariableFO fo2f_atom constr
+R705:711 FragSolve.Witness.CourseTheoremNames TwoVariableFO fo2_rel constr
+R715:718 Corelib.Init.Datatypes <> true constr
+R720:723 Corelib.Init.Datatypes <> true constr
+R727:734 FragSolve.Witness.CourseTheoremNames TwoVariableFO fo2f_top constr
+R742:749 FragSolve.Witness.CourseTheoremNames TwoVariableFO fo2f_bot constr
+def 761:780 <> demo_solve_fo2_fresh
+R786:800 FragSolve.Witness.CourseTheoremNames TwoVariableFO fo2_satisfiable def
+R803:822 FragSolve.Tactics.SolveFO2 <> fo2_query_of_formula def
+R824:841 demo <> demo_fresh_formula def
+R889:908 demo <> demo_solve_fo2_fresh ex
