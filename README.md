@@ -20,8 +20,8 @@ guarded-fragment, and CTL paths are fully constructive.
 ## Tactic catalogue
 
 | Tactic              | Fragment                                                | Closes goals of the shape                                    |
-| ------------------- | ------------------------------------------------------- | ------------------------------------------------------------ | ---------------- |
-| `solve_fo2`         | Two-variable first-order logic FO² (Mortimer 1975)      | `fo2_satisfiable Q` for `Q : FO2Query`                       | 
+| ------------------- | ------------------------------------------------------- | ------------------------------------------------------------ |
+| `solve_fo2`         | Two-variable first-order logic FO² (Mortimer 1975)      | `fo2_satisfiable Q` for `Q : FO2Query`                       |
 | `solve_guarded`     | Guarded fragment GF (Andréka–van Benthem–Németi 1998)   | `gf_satisfiable Q` for `Q : GFQuery`                         |
 | `solve_modal_K`     | Propositional modal logic K                             | `mk_decide_fn phi = b`, `mk_satisfiable phi` (modality-free) |
 | `solve_pdl`         | Propositional dynamic logic (Fischer–Ladner 1979)       | `pdl_satisfiable phi` for modality-free `phi`                |
