@@ -19,14 +19,14 @@ guarded-fragment, and CTL paths are fully constructive.
 
 ## Tactic catalogue
 
-| Tactic              | Fragment                                                | Closes goals of the shape                                    | Stdlib companion |
+| Tactic              | Fragment                                                | Closes goals of the shape                                    |
 | ------------------- | ------------------------------------------------------- | ------------------------------------------------------------ | ---------------- |
-| `solve_fo2`         | Two-variable first-order logic FO² (Mortimer 1975)      | `fo2_satisfiable Q` for `Q : FO2Query`                       | `firstorder`     |
-| `solve_guarded`     | Guarded fragment GF (Andréka–van Benthem–Németi 1998)   | `gf_satisfiable Q` for `Q : GFQuery`                         | `firstorder`     |
-| `solve_modal_K`     | Propositional modal logic K                             | `mk_decide_fn phi = b`, `mk_satisfiable phi` (modality-free) | `tauto`/`btauto` |
-| `solve_pdl`         | Propositional dynamic logic (Fischer–Ladner 1979)       | `pdl_satisfiable phi` for modality-free `phi`                | `solve_modal_K`  |
-| `solve_ctl`         | CTL model checking on finite Kripke structures          | `ctl_holds M w phi` for concrete `M : FiniteKripke`          | `solve_modal_K`  |
-| `solve_ltl`         | LTL model checking (gate-permissive semantics)          | `ltl_holds_on_run M start phi`                               | `solve_modal_K`  |
+| `solve_fo2`         | Two-variable first-order logic FO² (Mortimer 1975)      | `fo2_satisfiable Q` for `Q : FO2Query`                       | 
+| `solve_guarded`     | Guarded fragment GF (Andréka–van Benthem–Németi 1998)   | `gf_satisfiable Q` for `Q : GFQuery`                         |
+| `solve_modal_K`     | Propositional modal logic K                             | `mk_decide_fn phi = b`, `mk_satisfiable phi` (modality-free) |
+| `solve_pdl`         | Propositional dynamic logic (Fischer–Ladner 1979)       | `pdl_satisfiable phi` for modality-free `phi`                |
+| `solve_ctl`         | CTL model checking on finite Kripke structures          | `ctl_holds M w phi` for concrete `M : FiniteKripke`          |
+| `solve_ltl`         | LTL model checking (gate-permissive semantics)          | `ltl_holds_on_run M start phi`                               |
 
 Each tactic has a `_lite` sibling exposing the syntactically restricted
 sub-tactic that bypasses the classical fallback, useful when you know
