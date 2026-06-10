@@ -42,7 +42,7 @@ use `Stdlib.Lists.List`, `Stdlib.Logic.ClassicalEpsilon`, and a few
 releases.
 
 ```sh
-git clone https://github.com/<you>/decidable-fragment-solvers.git
+git clone https://github.com/jmw150/decidable-fragment-solvers.git
 cd decidable-fragment-solvers
 rocq makefile -f _CoqProject -o Makefile   # or: coq_makefile -f _CoqProject -o Makefile
 make -j4
